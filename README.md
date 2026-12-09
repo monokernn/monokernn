@@ -14,7 +14,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.e674b453.svg"/><img src="./atelier/languages.d3a70eef.svg" width="49%" alt="Top languages"/></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.ce43c8e6.svg"/><img src="./atelier/activity.f9e165c7.svg" width="100%" alt="Contribution activity"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.317cd7d1.svg"/><img src="./atelier/activity.41405f44.svg" width="100%" alt="Contribution activity"/></picture></p>
 
 <p align="center">
   <a href="https://github.com/monokernn/FABLE-5.2-UNPACKED"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-1-dark.5296ddb1.svg"/><img src="./atelier/repo-1.e49c89ff.svg" width="49%" alt="FABLE-5.2-UNPACKED"/></picture></a>
@@ -25,6 +25,6 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stack-dark.7f78bc34.svg"/><img src="./atelier/stack.2b43256a.svg" width="100%" alt="Tech stack"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.62e7bc1e.svg"/><img src="./atelier/footer.ed45cf70.svg" width="100%" alt="Footer"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.b2eb4c2b.svg"/><img src="./atelier/footer.f55dde81.svg" width="100%" alt="Footer"/></picture></p>
 
 <!-- readme-atelier:end -->
