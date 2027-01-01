@@ -14,7 +14,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.84bbd8dc.svg"/><img src="./atelier/languages.ae059c00.svg" width="49%" alt="Top languages"/></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.8e0a966f.svg"/><img src="./atelier/activity.a79362e8.svg" width="100%" alt="Contribution activity"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.d6624653.svg"/><img src="./atelier/activity.73b1c244.svg" width="100%" alt="Contribution activity"/></picture></p>
 
 <p align="center">
   <a href="https://github.com/monokernn/astra-6.3-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-1-dark.f2f14cd2.svg"/><img src="./atelier/repo-1.c3b2fea8.svg" width="49%" alt="astra-6.3-toolkit"/></picture></a>
@@ -25,6 +25,6 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stack-dark.7f78bc34.svg"/><img src="./atelier/stack.2b43256a.svg" width="100%" alt="Tech stack"/></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.6284c018.svg"/><img src="./atelier/footer.1902b802.svg" width="100%" alt="Footer"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.d81796b2.svg"/><img src="./atelier/footer.966d4164.svg" width="100%" alt="Footer"/></picture></p>
 
 <!-- readme-atelier:end -->
